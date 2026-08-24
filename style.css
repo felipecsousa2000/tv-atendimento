@@ -1,0 +1,263 @@
+
+* {
+    /* Faz largura e altura incluírem padding e borda */
+    box-sizing: border-box;
+
+    /* Remove margens padrão dos elementos */
+    margin: 0;
+
+    /* Remove espaçamentos internos padrão */
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    background-color: #0f172a;
+
+    /* Garante que o body tenha pelo menos a altura da tela */
+    min-height: 100vh;
+
+    /* Ativa o Flexbox */
+    display: flex;
+
+    /* Centraliza o painel na horizontal */
+    justify-content: center;
+
+    /* Centraliza o painel na vertical */
+    align-items: center;
+}
+
+
+/* ==========================================
+   PAINEL PRINCIPAL
+   ========================================== */
+
+.painel {
+
+    /* Ocupa 95% da largura da tela */
+    width: 95vw;
+
+    /* Ocupa 90% da altura da tela */
+    height: 90vh;
+
+    /* Organiza os dois lados lado a lado */
+    display: flex;
+
+    /* Cria espaço entre os dois lados */
+    gap: 20px;
+}
+
+
+/* ==========================================
+   LADO ESQUERDO
+   ========================================== */
+
+.lado-esquerdo {
+
+    /* Define que o lado esquerdo ocupa 30% */
+    width: 30%;
+
+    /* Ativa o Flexbox */
+    display: flex;
+
+    /* Coloca os elementos um abaixo do outro */
+    flex-direction: column;
+
+    /* Cria espaço entre os cartões */
+    gap: 20px;
+}
+
+
+/* ==========================================
+   LADO DIREITO
+   ========================================== */
+
+.lado-direito {
+
+    /* Define que o lado direito ocupa 70% */
+    width: 70%;
+
+    /* Ativa o Flexbox */
+    display: flex;
+
+    /* Coloca os elementos um abaixo do outro */
+    flex-direction: column;
+
+    /* Cria espaço entre os cartões */
+    gap: 20px;
+}
+
+
+/* ==========================================
+   CARTÕES
+   ========================================== */
+
+.card {
+
+    background-color: white;
+
+    /* Arredonda os cantos do cartão */
+    border-radius: 20px;
+
+    /* Cria espaço interno entre o conteúdo e a borda */
+    padding: 30px;
+
+    /* Ativa o Flexbox dentro do cartão */
+    display: flex;
+
+    /* Organiza os elementos verticalmente */
+    flex-direction: column;
+
+    /* Centraliza o conteúdo verticalmente */
+    justify-content: center;
+
+    /* Centraliza o conteúdo horizontalmente */
+    align-items: center;
+
+    /* Centraliza os textos */
+    text-align: center;
+
+    /* Cria uma sombra ao redor do cartão */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ==========================================
+   GUICHÊ
+   ========================================== */
+
+.guiche {
+
+    /* Define que o cartão ocupa 40% da altura */
+    height: 40%;
+}
+
+.guiche h2 {
+    font-size: 2.5vw;
+}
+
+
+/* Número do guichê */
+.numero {
+
+    font-size: 8vw;
+
+    /* Deixa o número em negrito */
+    font-weight: bold;
+
+    /* Cria espaço acima do número */
+    margin-top: 20px;
+}
+
+
+/* ==========================================
+   HISTÓRICO
+   ========================================== */
+
+.historico {
+
+    /* Define que o histórico ocupa 60% da altura */
+    height: 60%;
+
+    /* Alinha o conteúdo começando pelo topo */
+    justify-content: flex-start;
+}
+
+.historico h2 {
+    font-size: 2vw;
+
+    /* Cria espaço abaixo do título */
+    margin-bottom: 25px;
+}
+
+
+/* Cada chamada do histórico */
+.chamada {
+
+    /* Faz a chamada ocupar toda a largura */
+    width: 100%;
+
+    /* Ativa o Flexbox */
+    display: flex;
+
+    /* Coloca os textos nas extremidades */
+    justify-content: space-between;
+
+    /* Cria espaço interno vertical */
+    padding: 15px 0;
+
+    /* Cria uma linha separando as chamadas */
+    border-bottom: 2px solid #ddd;
+
+    font-size: 1.5vw;
+}
+
+.chamada strong {
+
+    /* Deixa o nome em negrito */
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   CHAMADA ATUAL
+   ========================================== */
+
+.chamada-atual {
+
+    /* Ocupa 75% da altura do lado direito */
+    height: 75%;
+}
+
+.chamada-atual h2 {
+    font-size: 3vw;
+
+    /* Cria espaço abaixo do título */
+    margin-bottom: 30px;
+}
+
+
+/* Nome da pessoa chamada */
+.nome {
+
+    font-size: 6vw;
+
+    /* Deixa o nome em negrito */
+    font-weight: bold;
+
+    /* Cria espaço abaixo do nome */
+    margin-bottom: 30px;
+}
+
+
+/* Mensagem para o paciente */
+.mensagem {
+
+    font-size: 2.5vw;
+
+    /* Deixa a mensagem em negrito */
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   RODAPÉ
+   ========================================== */
+
+.rodape {
+
+    /* Ocupa 25% da altura do lado direito */
+    height: 25%;
+}
+
+.rodape h1 {
+    font-size: 3vw;
+
+    /* Cria espaço abaixo do título */
+    margin-bottom: 10px;
+}
+
+.rodape p {
+    font-size: 1.5vw;
+}
